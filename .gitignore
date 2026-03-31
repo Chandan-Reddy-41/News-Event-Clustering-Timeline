@@ -1,3 +1,20 @@
+# Python caches
 __pycache__/
-models/*.joblib
+*.py[cod]
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Large Data & Models
 data/*.json
+models/*.joblib
+
+# Local Results (Optional - keep if you want to show examples)
+# results/*.png
+# results/*.html
+
+# OS files
+.DS_Store
+Thumbs.db
