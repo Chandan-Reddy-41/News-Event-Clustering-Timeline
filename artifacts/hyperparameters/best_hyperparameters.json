@@ -1,0 +1,14 @@
+{
+    "embedding_model": "all-MiniLM-L6-v2",
+    "metric": "cosine",
+    "distance_threshold": 0.58,
+    "linkage": "average",
+    "alpha": 0.25,
+    "tau_days": 10.0,
+    "discovered_clusters": 3870,
+    "silhouette_score": 0.10881925469141525,
+    "davies_bouldin_score": 1.3626589164610874,
+    "singleton_ratio": 0.4532299741602067,
+    "avg_cluster_size": 2.5007751937984497,
+    "composite_score": -0.0274466369546935
+}

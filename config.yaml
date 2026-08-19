@@ -1,0 +1,57 @@
+project:
+  name: "AI News Event Clustering & Timeline Builder"
+  version: "1.0.0"
+  target_years: [2018, 2019, 2020, 2021, 2022]
+
+pipeline:
+  default_target_year: 2022
+  time_decay_alpha: 0.35
+  time_decay_tau_days: 7.0
+
+ui:
+  page_title: "AI News Event Tracker"
+  page_icon: "📰"
+  layout: "wide"
+  initial_sidebar_state: "expanded"
+  dashboard_title: "📰 AI News Event Tracker & Evolution Timeline"
+  dashboard_caption: "Discovering, grouping, and tracking evolving real-world news stories using Transformer Embeddings & Hierarchical Agglomerative Clustering."
+  welcome_title: "NewsPulse Intelligence Platform"
+  welcome_subtitle: "Dynamic Story Arc & Event Evolution Tracking"
+  welcome_description: "Analyzing multi-article news coverage, mapping temporal event dynamics, and grouping interconnected global story chains in real time."
+  system_architecture_title: "⚡ System Architecture & Technology Stack"
+
+data:
+  raw_data_path: "data/raw/News_Category_Dataset_v3.json"
+  processed_dir: "data/processed"
+  embeddings_dir: "data/embeddings"
+
+artifacts:
+  models_dir: "artifacts/models_joblib"
+  embeddings_dir: "artifacts/embeddings"
+  hyperparameters_dir: "artifacts/hyperparameters"
+  hyperparameters_json: "artifacts/hyperparameters/best_hyperparameters.json"
+
+default_clustering:
+  embedding_model: "all-MiniLM-L6-v2"
+  metric: "cosine"
+  linkage: "average"
+  distance_threshold: 0.55
+
+model:
+  sentence_transformer_model: "all-MiniLM-L6-v2"
+  batch_size: 64
+  normalize_embeddings: true
+
+clustering:
+  linkage: "average"
+  metric: "cosine"
+  distance_threshold: 1.00
+  top_keywords_per_cluster: 5
+
+exports:
+  save_local_csv: true
+
+huggingface:
+  repo_id: "Chandan-Reddy/news-event-clustering-artifacts"
+  repo_type: "model"
+  token_env_var: "HF_TOKEN"

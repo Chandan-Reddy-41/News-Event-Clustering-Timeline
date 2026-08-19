@@ -1,0 +1,49 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+
+# Local test output
+.pytest_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# Local datasets and generated runtime artifacts
+data/raw/*
+!data/raw/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+
+artifacts/embeddings/*
+!artifacts/embeddings/.gitkeep
+
+artifacts/models_joblib/*
+!artifacts/models_joblib/.gitkeep
+
+# Keep only the small tuned parameter file
+artifacts/hyperparameters/*
+!artifacts/hyperparameters/.gitkeep
+!artifacts/hyperparameters/best_hyperparameters.json
+
+# Secrets
+.streamlit/secrets.toml
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.log
+
+# Notebook scratch
+note_books/
