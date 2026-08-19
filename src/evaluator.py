@@ -132,13 +132,3 @@ def save_metrics_json(metrics: dict, save_path: str) -> None:
     with open(save_path, "w", encoding="utf-8") as file:
         json.dump(clean_metrics, file, indent=4)
     logger.info("Saved evaluation metrics report to %s", save_path)
-
-
-def load_metrics_json(load_path: str) -> Optional[dict]:
-    """Loads saved metrics dictionary from a JSON report file."""
-    if not os.path.exists(load_path):
-        return None
-    with open(load_path, "r", encoding="utf-8") as f:
-        return json.load(f)
-
-

@@ -11,7 +11,7 @@ import streamlit as st
 from huggingface_hub import hf_hub_download
 
 from config import config
-from src.evaluator import load_metrics_json
+from src.metrics_loader import load_metrics_json
 from src.visualiser import (
     create_event_behavior_matrix,
     create_interactive_timeline,

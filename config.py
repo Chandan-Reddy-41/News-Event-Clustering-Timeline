@@ -25,14 +25,12 @@ class ProjectConfig:
 class DataConfig:
     raw_data_path: str
     processed_dir: str
-    embeddings_dir: str
 
 
 @dataclass(slots=True)
 class ArtifactsConfig:
     models_dir: str
     embeddings_dir: str = "artifacts/embeddings"
-    data_dir: str = "artifacts/data"
     hyperparameters_dir: str = "artifacts/hyperparameters"
     hyperparameters_json: str = "artifacts/hyperparameters/best_hyperparameters.json"
 
@@ -145,7 +143,6 @@ class Config:
 
         for folder in (
             self.data.processed_dir,
-            self.data.embeddings_dir,
             self.artifacts.models_dir,
             self.artifacts.hyperparameters_dir,
         ):

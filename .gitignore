@@ -8,7 +8,12 @@ __pycache__/
 venv/
 .venv/
 env/
+ENV/
+
+# Environment and local secrets
 .env
+.env.*
+!.env.example
 
 # Local test output
 .pytest_cache/
@@ -34,7 +39,7 @@ artifacts/hyperparameters/*
 !artifacts/hyperparameters/.gitkeep
 !artifacts/hyperparameters/best_hyperparameters.json
 
-# Secrets
+# Streamlit secrets
 .streamlit/secrets.toml
 
 # IDE and OS files

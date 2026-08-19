@@ -23,7 +23,6 @@ ui:
 data:
   raw_data_path: "data/raw/News_Category_Dataset_v3.json"
   processed_dir: "data/processed"
-  embeddings_dir: "data/embeddings"
 
 artifacts:
   models_dir: "artifacts/models_joblib"
