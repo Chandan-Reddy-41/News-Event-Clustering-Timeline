@@ -12,6 +12,8 @@ An end-to-end Machine Learning pipeline and interactive Streamlit application th
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Artifacts-yellow)](https://huggingface.co/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
+[![Live Demo](https://img.shields.io/badge/🚀%20Live%20Demo-Streamlit-red?style=for-the-badge&logo=streamlit)](https://news-event-clustering-timeline.streamlit.app/)
+
 ---
 
 ## 📌 Key Features
@@ -21,6 +23,24 @@ An end-to-end Machine Learning pipeline and interactive Streamlit application th
 * **Automated Story Summarization**: Generates narrative summaries and timeline milestones for each detected event cluster.
 * **Decoupled Architecture**: Separates codebase execution (GitHub) from heavy model/vector binaries, utilizing dynamic runtime fetching from Hugging Face Model Hub.
 * **Interactive Analytics Dashboard**: Filterable Streamlit interface powered by custom Plotly visualizations for evaluating article volume, silhouette cluster scores, and temporal event progressions.
+
+---
+
+## 🚀 Live Demo
+
+**Explore the deployed application:**
+
+👉 https://news-event-clustering-timeline.streamlit.app/
+
+The interactive dashboard allows users to:
+
+- Explore discovered news events
+- Track event evolution over time
+- Inspect grouped articles
+- Evaluate clustering quality
+- Explore the underlying clustered dataset
+- Filter results by dataset year and news category
+- Download filtered data as CSV
 
 ---
 
